@@ -2,6 +2,6 @@ Welcome to the ecpp wiki!
 
 Directives:
 
- - [`%define`](define)
- - [`%replace`](replace)
- - [`%rule`](rule)
+ - [`#def`](define)
+ - [`#replace`](replace)
+ - [`#rule`](rule)
